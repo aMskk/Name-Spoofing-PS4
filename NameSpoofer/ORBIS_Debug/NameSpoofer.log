@@ -1,0 +1,85 @@
+﻿  prx.cpp
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(88,9): warning : format specifies type 'unsigned long long' but the argument has type 'uint64_t' (aka 'unsigned long') [-Wformat]
+     87 |                                 printf("[Memory] Data[%d] found: 0x%llx | Size: 0x%llx\n",
+        |                                                                    ~~~~
+        |                                                                    %lx
+     88 |                                         i, (uint64_t)info.start, region_size);
+        |                                            ^~~~~~~~~~~~~~~~~~~~
+  fix-it:"C:\\Users\\misak\\Desktop\\NameSpoofer\\NameSpoofer\\prx.cpp":{87:40-87:44}:"%lx"
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(88,31): warning : format specifies type 'unsigned long long' but the argument has type 'uint64_t' (aka 'unsigned long') [-Wformat]
+     87 |                                 printf("[Memory] Data[%d] found: 0x%llx | Size: 0x%llx\n",
+        |                                                                                   ~~~~
+        |                                                                                   %lx
+     88 |                                         i, (uint64_t)info.start, region_size);
+        |                                                                  ^~~~~~~~~~~
+  fix-it:"C:\\Users\\misak\\Desktop\\NameSpoofer\\NameSpoofer\\prx.cpp":{87:55-87:59}:"%lx"
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(103,35): warning : flag ' ' results in undefined behavior with 'x' conversion specifier [-Wformat]
+    103 |         printf("[Memory] Base found: 0x % llx | Size : 0x % llx(%llu MB)\n", (uint64_t)largest_start, largest_size, largest_size >> 20);
+        |                                         ~^~~~
+  fix-it:"C:\\Users\\misak\\Desktop\\NameSpoofer\\NameSpoofer\\prx.cpp":{103:35-103:36}:""
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(103,71): warning : format specifies type 'unsigned long long' but the argument has type 'uint64_t' (aka 'unsigned long') [-Wformat]
+    103 |         printf("[Memory] Base found: 0x % llx | Size : 0x % llx(%llu MB)\n", (uint64_t)largest_start, largest_size, largest_size >> 20);
+        |                                         ~~~~~                                ^~~~~~~~~~~~~~~~~~~~~~~
+        |                                         % lx
+  fix-it:"C:\\Users\\misak\\Desktop\\NameSpoofer\\NameSpoofer\\prx.cpp":{103:34-103:39}:"% lx"
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(103,53): warning : flag ' ' results in undefined behavior with 'x' conversion specifier [-Wformat]
+    103 |         printf("[Memory] Base found: 0x % llx | Size : 0x % llx(%llu MB)\n", (uint64_t)largest_start, largest_size, largest_size >> 20);
+        |                                                           ~^~~~
+  fix-it:"C:\\Users\\misak\\Desktop\\NameSpoofer\\NameSpoofer\\prx.cpp":{103:53-103:54}:""
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(103,96): warning : format specifies type 'unsigned long long' but the argument has type 'uint64_t' (aka 'unsigned long') [-Wformat]
+    103 |         printf("[Memory] Base found: 0x % llx | Size : 0x % llx(%llu MB)\n", (uint64_t)largest_start, largest_size, largest_size >> 20);
+        |                                                           ~~~~~                                       ^~~~~~~~~~~~
+        |                                                           % lx
+  fix-it:"C:\\Users\\misak\\Desktop\\NameSpoofer\\NameSpoofer\\prx.cpp":{103:52-103:57}:"% lx"
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(103,110): warning : format specifies type 'unsigned long long' but the argument has type 'uint64_t' (aka 'unsigned long') [-Wformat]
+    103 |         printf("[Memory] Base found: 0x % llx | Size : 0x % llx(%llu MB)\n", (uint64_t)largest_start, largest_size, largest_size >> 20);
+        |                                                                 ~~~~                                                ^~~~~~~~~~~~~~~~~~
+        |                                                                 %lu
+  fix-it:"C:\\Users\\misak\\Desktop\\NameSpoofer\\NameSpoofer\\prx.cpp":{103:58-103:62}:"%lu"
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(129,51): warning : format specifies type 'unsigned long long' but the argument has type 'uint64_t' (aka 'unsigned long') [-Wformat]
+    129 |                         printf("[Pattern] %s found at 0x%llx\n", name, (uint64_t)result);
+        |                                                         ~~~~           ^~~~~~~~~~~~~~~~
+        |                                                         %lx
+  fix-it:"C:\\Users\\misak\\Desktop\\NameSpoofer\\NameSpoofer\\prx.cpp":{129:36-129:40}:"%lx"
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(146,4): warning : format specifies type 'unsigned long long' but the argument has type 'uint64_t' (aka 'unsigned long') [-Wformat]
+    145 |                 printf("[mprotect] page=0x%llx prot=0x%X type=0x%X\n",
+        |                                           ~~~~
+        |                                           %lx
+    146 |                         page, info.protection, info.memoryType);
+        |                         ^~~~
+  fix-it:"C:\\Users\\misak\\Desktop\\NameSpoofer\\NameSpoofer\\prx.cpp":{145:29-145:33}:"%lx"
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(259,11): warning : ISO C++11 does not allow conversion from string literal to 'char *' [-Wwritable-strings]
+    259 |                         Notify("amsk PRX loaded !");
+        |                                ^
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(322,7): warning : unused variable 'comboDone' [-Wunused-variable]
+    322 |         bool comboDone = false;
+        |              ^~~~~~~~~
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(324,7): warning : unused variable 'combo1Done' [-Wunused-variable]
+    324 |         bool combo1Done = false;
+        |              ^~~~~~~~~~
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(325,7): warning : unused variable 'combo2Done' [-Wunused-variable]
+    325 |         bool combo2Done = false;
+        |              ^~~~~~~~~~
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(326,7): warning : unused variable 'combo3Done' [-Wunused-variable]
+    326 |         bool combo3Done = false;
+        |              ^~~~~~~~~~
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(327,7): warning : unused variable 'combo4Done' [-Wunused-variable]
+    327 |         bool combo4Done = false;
+        |              ^~~~~~~~~~
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(328,7): warning : unused variable 'combo5Done' [-Wunused-variable]
+    328 |         bool combo5Done = false;
+        |              ^~~~~~~~~~
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(329,7): warning : unused variable 'combo6Done' [-Wunused-variable]
+    329 |         bool combo6Done = false;
+        |              ^~~~~~~~~~
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(330,7): warning : unused variable 'combo7Done' [-Wunused-variable]
+    330 |         bool combo7Done = false;
+        |              ^~~~~~~~~~
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(410,9): warning : ISO C++11 does not allow conversion from string literal to 'char *' [-Wwritable-strings]
+    410 |         Notify("amsk SPRX started");
+        |                ^
+C:\Users\misak\Desktop\NameSpoofer\NameSpoofer\prx.cpp(32,13): warning : unused variable 'CustomUsername' [-Wunused-variable]
+     32 | static bool CustomUsername = false;
+        |             ^~~~~~~~~~~~~~
+  20 warnings generated.
+  NameSpoofer.vcxproj -> C:\Users\misak\Desktop\NameSpoofer\ORBIS_Debug\NameSpoofer.prx
